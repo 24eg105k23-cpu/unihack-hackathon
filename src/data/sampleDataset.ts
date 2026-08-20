@@ -1,0 +1,130 @@
+import { RawProduct } from '../types';
+
+/**
+ * Default sample raw catalog dataset
+ * Matching the exact columns of `Unihack_ Sample Dataset - Input.csv`:
+ * Mfg_Part_Num, Part_Desc, E1_Brand, Unilog_Brand, DIB_Brand, Part_Manuf
+ */
+export const DEFAULT_RAW_PRODUCTS: RawProduct[] = [
+  {
+    Mfg_Part_Num: 'PDSH4816AF',
+    Part_Desc: 'PDSH4816AF Dishwasher SS - Display Only',
+    Part_Manuf: 'Frigidaire',
+    E1_Brand: 'Frigidaire',
+    Unilog_Brand: '-- No Unilog Brand --',
+    DIB_Brand: 'FRIGIDAIRE',
+  },
+  {
+    Mfg_Part_Num: 'FDPH4316AS',
+    Part_Desc: 'FDPH4316AS 24 in Built-In Dishwasher 52 dBA 120V 15A SS',
+    Part_Manuf: 'Frigidaire',
+    E1_Brand: 'Frigidaire',
+    Unilog_Brand: '-- No Unilog Brand --',
+    DIB_Brand: 'FRIGIDAIRE',
+  },
+  {
+    Mfg_Part_Num: 'FGID2476SF',
+    Part_Desc: 'FGID2476SF 24" Built-In Dishwasher 5-Wash Cycle 49 dBA Smudge-Proof Stainless Steel',
+    Part_Manuf: 'Frigidaire Gallery',
+    E1_Brand: 'Frigidaire',
+    Unilog_Brand: 'FRIGIDAIRE',
+    DIB_Brand: 'FRIGIDAIRE',
+  },
+  {
+    Mfg_Part_Num: 'FFCD2418US',
+    Part_Desc: 'FFCD2418US 24 in Built-In Dishwasher 3-Wash Cycle 55 dBA 120V SS Direct Wire',
+    Part_Manuf: 'Frigidaire',
+    E1_Brand: 'Frigidaire',
+    Unilog_Brand: '-- No Unilog Brand --',
+    DIB_Brand: 'FRIGIDAIRE',
+  },
+  {
+    Mfg_Part_Num: 'FFID2426TS',
+    Part_Desc: 'FFID2426TS 24" Built-In Dishwasher 4-Wash Cycle 54 dBA SS 120V 15A',
+    Part_Manuf: 'Electrolux Home Products / Frigidaire',
+    E1_Brand: 'Frigidaire',
+    Unilog_Brand: 'FRIGIDAIRE',
+    DIB_Brand: 'FRIGIDAIRE',
+  },
+  {
+    Mfg_Part_Num: 'SHEM63W55N',
+    Part_Desc: 'SHEM63W55N 300 Series 24 in Built-In Dishwasher 44 dBA Stainless Steel',
+    Part_Manuf: 'Bosch Home Appliances',
+    E1_Brand: 'Bosch',
+    Unilog_Brand: 'BOSCH',
+    DIB_Brand: 'BOSCH',
+  },
+  {
+    Mfg_Part_Num: 'GDP665SYNFS',
+    Part_Desc: 'GDP665SYNFS 24 Inch Top Control Built-In Dishwasher Fingerprint Resistant SS 120V',
+    Part_Manuf: 'GE Appliances',
+    E1_Brand: 'GE Appliances',
+    Unilog_Brand: 'GE APPLIANCES',
+    DIB_Brand: 'GE',
+  },
+  {
+    Mfg_Part_Num: 'WDT750SAKZ',
+    Part_Desc: 'WDT750SAKZ 24-Inch Built-In Dishwasher with Sensor Cycle 47 dBA Stainless Steel',
+    Part_Manuf: 'Whirlpool',
+    E1_Brand: 'Whirlpool',
+    Unilog_Brand: 'WHIRLPOOL',
+    DIB_Brand: 'WHIRLPOOL',
+  },
+  {
+    Mfg_Part_Num: 'KDFE104HPS',
+    Part_Desc: 'KDFE104HPS 24 in Built-In Dishwasher with PrintShield Finish 47 dBA',
+    Part_Manuf: 'KitchenAid',
+    E1_Brand: 'KitchenAid',
+    Unilog_Brand: 'KITCHENAID',
+    DIB_Brand: 'KITCHENAID',
+  },
+  {
+    Mfg_Part_Num: 'MDB4949SKZ',
+    Part_Desc: 'MDB4949SKZ Dual Power Filtration Dishwasher 50 dBA SS',
+    Part_Manuf: 'Maytag',
+    E1_Brand: 'Maytag',
+    Unilog_Brand: 'MAYTAG',
+    DIB_Brand: 'MAYTAG',
+  },
+  // Low confidence & Review items
+  {
+    Mfg_Part_Num: '3/8 CPLG BRS 150#',
+    Part_Desc: '3/8 CPLG BRS 150#',
+    Part_Manuf: '-- Unbranded --',
+    E1_Brand: '-- No Brand --',
+    Unilog_Brand: '-- No Unilog Brand --',
+    DIB_Brand: '-- No DIB Brand --',
+  },
+  {
+    Mfg_Part_Num: '70-105-01',
+    Part_Desc: '1-1/2 IN BRZ BALL VALVE 600 WOG NPT',
+    Part_Manuf: 'Conbraco / Apollo',
+    E1_Brand: 'Apollo',
+    Unilog_Brand: 'APOLLO',
+    DIB_Brand: 'APOLLO VALVES',
+  },
+  {
+    Mfg_Part_Num: 'EM3554T',
+    Part_Desc: '1.5HP 1750RPM 56C TEFC 115/230V 1PH AC MOTOR',
+    Part_Manuf: 'Baldor Electric',
+    E1_Brand: 'Baldor',
+    Unilog_Brand: 'BALDOR',
+    DIB_Brand: 'BALDOR RELIANCE',
+  },
+  {
+    Mfg_Part_Num: 'QO120',
+    Part_Desc: 'QO 20A 1-POLE CIRCUIT BREAKER 120/240V 10KA PLUG-ON',
+    Part_Manuf: 'Square D',
+    E1_Brand: 'Square D',
+    Unilog_Brand: 'SQUARE D',
+    DIB_Brand: 'SCHNEIDER ELECTRIC',
+  },
+  {
+    Mfg_Part_Num: '2804-20',
+    Part_Desc: 'M18 FUEL 1/2 IN HAMMER DRILL/DRIVER (TOOL ONLY)',
+    Part_Manuf: 'Milwaukee Tool',
+    E1_Brand: 'Milwaukee',
+    Unilog_Brand: 'MILWAUKEE',
+    DIB_Brand: 'MILWAUKEE ELECTRIC TOOL',
+  },
+];
