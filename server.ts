@@ -1,6 +1,5 @@
 import express from 'express';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import { createServer as createViteServer } from 'vite';
 import { RawProduct, EnrichedProduct } from './src/types';
 import { enrichProduct } from './server/enricher';
@@ -10,8 +9,7 @@ import { DEFAULT_RAW_PRODUCTS } from './src/data/sampleDataset';
 import { GROUND_TRUTH_DATASET } from './src/data/groundTruth';
 import { getReferenceDataStats } from './src/referenceData';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+
 
 async function startServer() {
   const app = express();
